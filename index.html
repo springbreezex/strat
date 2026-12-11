@@ -1305,9 +1305,44 @@ let data = {
       "P4 - 還是小丑": {
         tag: "p4",
         strategies: {
-          "縫合": {
-            tag: "mix",
-            content: `待更`
+          "前半真假儲存詳解": {
+            tag: "first-half",
+            content: `
+<b>前半真假儲存詳解</b> <br>
+爲方便解釋，以下爲部分名詞簡稱:<br>
+<b>小黃</b> - カオス / 混沌 / Chaos<br>
+<b>小黑</b> - エクスデス / 艾克斯迪司 / Exdeath<br>
+<br>待更<br><br>
+<table class="table-style">
+<tr><th></th><th>解說</th><th>圖例</th></tr>
+<tr><td><h2>1</h2></td><td><b>卡夫卡</b>會召喚小黃及小藍,兩個會分別給最近四名玩家debuff({umad_epic_hero_debuff}及{umad_fated_hero_debuff})。<br>只有帶其debuff的玩家能對其造成傷害。<br><br><b>西邊小黃誘導:</b> MT{job:umad_mt},H1{job:umad_h1},D1{job:umad_d1},D2{job:umad_d2}<br><b>東邊小藍誘導:</b> ST{job:umad_st},H2{job:umad_h2},D3{job:umad_d3},D4{job:umad_d4}</td><td><img src="assets/images/fight/ult-umad/p3-slide1.png" width=400></td></tr>
+<tr><td><h2>2</h2></td><td>分配debuff後，雙坦將小黃及小藍拉至場中並等待讀條生成三顆屬性水晶及分配另外兩組隨機debuff。<br><br>三個屬性水晶必定生成在三個斜點處，<b>風水晶</b>必定爲水及火水晶中間，以下機制主要<b>以風水晶爲基準</b>，水及火水晶有機會相反位置，如相反則<b>以風水晶基準</b>鏡像處理。<br><br>每人會獲得{umad_tailwind_debuff}或{umad_headwind_debuff}，將會在後續解釋及處理(第10頁)<br><br>然後其中一名坦補及一名DPS會獲得{umad_dynamic_fluid_debuff}，及另一名坦補及另一名DPS會獲得{umad_entropy_debuff}，時間一組長一組短。<br>此攻略將不解釋{umad_dynamic_fluid_debuff}{umad_entropy_debuff}debuff效果，按照站位站好即可。</td><td><img src="assets/images/fight/ult-umad/p3-slide2.png" width=400></td></tr>
+
+</table>`
+          },
+          "開始處理流程": {
+            tag: "blackhole",
+            content: `
+爲方便解釋，以下爲部分名詞簡稱:<br>
+<b>小黃</b> - カオス / 混沌 / Chaos<br>
+<b>小黑</b> - エクスデス / 艾克斯迪司 / Exdeath<br>
+<b>流程解說:</b> <br>
+<table class="table-style">
+<tbody><tr><th></th><th>解說</th><th>圖例</th></tr>
+<tr><td><h2>1</h2></td><td><b>卡夫卡</b>會分別召喚小黃及小黑在西北及東北處並進行一系列真假球，需要記得小黃小黑的真假球來判定機制處理方法。<br>參照<b>前半真假儲存詳解</b> </td><td><img src="assets/images/fight/ult-umad/p4-slide1.png" width="400"></td></tr>
+<tr><td><h2>2</h2></td><td>  </td><td><img src="assets/images/fight/ult-umad/p4-slide2a.png" data-case="小黑真" width="400"><img src="assets/images/fight/ult-umad/p4-slide2b.png" data-case="小黑假" width="400"></td></tr>
+<tr><td><h2>3</h2></td><td>  </td><td><img src="assets/images/fight/ult-umad/p4-slide3.png" width="400"></td></tr>
+<tr><td><h2>4</h2></td><td>  </td><td><img src="assets/images/fight/ult-umad/p4-slide4a.png" data-case="真雷圈" width="400"><img src="assets/images/fight/ult-umad/p4-slide4b.png" data-case="假雷圈" width="400"></td></tr>
+<tr><td><h2>5</h2></td><td>  </td><td><img src="assets/images/fight/ult-umad/p4-slide5.png" width="400"></td></tr>
+<tr><td><h2>6</h2></td><td>  </td><td><img src="assets/images/fight/ult-umad/p4-slide6a.png" data-case="火月環" width="400"><img src="assets/images/fight/ult-umad/p4-slide6b.png" data-case="火鋼鐵" width="400"></td></tr>
+<tr><td><h2>7</h2></td><td>  </td><td><img src="assets/images/fight/ult-umad/p4-slide7a.png" data-case="真冰圈" width="400"><img src="assets/images/fight/ult-umad/p4-slide7b.png" data-case="假冰圈" width="400"></td></tr>
+<tr><td><h2>8</h2></td><td>  </td><td><img src="assets/images/fight/ult-umad/p4-slide8.png" width="400"></td></tr>
+<tr><td><h2>9</h2></td><td>  </td><td><img src="assets/images/fight/ult-umad/p4-slide9.png" width="400"></td></tr>
+<tr><td><h2>10</h2></td><td>  </td><td><img src="assets/images/fight/ult-umad/p4-slide10a.png" data-case="水月環" width="400"><img src="assets/images/fight/ult-umad/p4-slide10b.png" data-case="水鋼鐵" width="400"></td></tr>
+
+
+</tbody></table>
+`
           }
         }
       },
